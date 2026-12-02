@@ -22,7 +22,7 @@ export default function Effect() {
   }, []);
 
   return (
-    <div className="main-container h-52 md:h-32">
+    <div className="main-container h-full">
       <h2>Effect Component</h2>
       <p>{text}</p>
       <p>{num}</p>

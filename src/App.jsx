@@ -34,7 +34,7 @@ function App() {
       </div>
       <Info />
       <Effect />
-      <div className="main-container h-38">
+      <div className="main-container h-full">
         <h2>Burada provide ile melumat alinacaq.</h2>
         <p>{data.text}</p>
         <p>{data.name}</p>
