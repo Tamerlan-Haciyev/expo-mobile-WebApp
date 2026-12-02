@@ -4,6 +4,7 @@ import Effect from "./components/Effect";
 import { useData } from "./Contex/ContextData";
 import Todos from "./components/Todos";
 import Top from "./components/Top";
+import AdMarquee from "./components/Ads/Ads";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -17,6 +18,7 @@ function App() {
 
   return (
     <div className="p-3">
+      <AdMarquee />
       <Top />
       <div
         className={`border border-gray-300 rounded-2xl p-3 shadow-xl ${bgColor}`}
