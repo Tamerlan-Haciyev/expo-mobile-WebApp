@@ -2,8 +2,9 @@ import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 
 async function fetchTodos(page) {
+  const baseUrl = import.meta.env.VITE_JSON_PLACEHOLDER;
   const res = await fetch(
-    `https://jsonplaceholder.typicode.com/todos?_page=${page}&_limit=5`
+    `${baseUrl}/todos?_page=${page}&_limit=5`
   );
   if (!res.ok) throw new Error("Status: " + res.status);
   return res.json();
